@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notice Board</title>
+    <script src="https://cdn.socket.io/socket.io-3.0.1.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="board.css">
+    <script src="board.js"></script>
+</head>
+<body>
+    <div class="nav">
+        <a href="page.html">Home    |</a>
+        <a href="board.html">Message Board</a>
+    </div>
+    
+    <h1>Message board</h1>
+
+    <p class="label">Message:</p>
+    <input type="text" id="msg">
+    <button id="send">Send</button>
+
+    <div id="board"></div>
+</body>
+</html>
